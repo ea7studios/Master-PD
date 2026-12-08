@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Poison (Type) | Master PD</title>
+        <link rel="stylesheet" href="pokemon_type.css">
+    </head>
+    <body>
+        <nav>
+            <a href="index.html">
+                <img src="images/240px-Generation_I_Pokédex.png" alt="Master Pokedex Logo" width="60px">
+            </a>
+            <a href="index.html">Home</a>
+            <a href="#pokemon">Pokemon</a>
+            <label for="open-settings" class="btn">Open Settings?</label>
+            <input type="checkbox" id="open-settings" hidden>
+            <div class="show-modal">
+                <h3>Want to change the theme?</h3>
+                <label><input type="radio" id="default" name="theme" checked> Default</label>
+                <label><input type="radio" id="normal" name="theme"> Normal</label>
+                <label><input type="radio" id="fire" name="theme"> Fire</label>
+                <label><input type="radio" id="water" name="theme"> Water</label>
+                <label><input type="radio" id="grass" name="theme"> Grass</label>
+                <label><input type="radio" id="electric" name="theme"> Electric</label>
+                <label><input type="radio" id="ice" name="theme"> Ice</label>
+                <label><input type="radio" id="fighting" name="theme"> Fighting</label>
+                <label><input type="radio" id="poison" name="theme"> Poison</label>
+                <label><input type="radio" id="ground" name="theme"> Ground</label>
+                <label><input type="radio" id="flying" name="theme"> Flying</label>
+                <label><input type="radio" id="psychic" name="theme"> Psychic</label>
+                <label><input type="radio" id="bug" name="theme"> Bug</label>
+                <label><input type="radio" id="rock" name="theme"> Rock</label>
+                <label><input type="radio" id="ghost" name="theme"> Ghost</label>
+                <label><input type="radio" id="dragon" name="theme"> Dragon</label>
+
+                <label for="open-settings" class="close-btn">Close</label>
+            </div>
+        </nav>
+        <main>
+            <h1>Poison Type</h1>
+            <section id="type-chart">
+                <h2>Battle Properties</h2>
+                <hr>
+                <div id="type-chart-div">
+                    <table id="off-table">
+                        <thead>
+                            <th colspan="3">Offensive Properties of Poison type</th>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th>Super effective (&times;2)</th>
+                                <th>Not very effective (&times;1/2)</th>
+                                <th>No effect (&times;0)</th>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div>Grass</div>
+                                    <div>Bug</div>
+                                </td>
+                                <td>
+                                    <div>Poison</div>
+                                    <div>Ground</div>
+                                    <div>Rock</div>
+                                    <div></div>
+                                </td>
+                                <td>
+                                    <div></div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <table id="def-table">
+                        <thead>
+                            <th colspan="3">Defensive Properties of Poison Pokémon</th>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th>Weak to (&times;2)</th>
+                                <th>Resists (&times;1/2)</th>
+                                <th>Immune to (&times;0) </th>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div>Ground</div>
+                                    <div>Psychic</div>
+                                    <div>Bug</div>
+                                </td>
+                                <td>
+                                    <div>Grass</div>
+                                    <div>Fighting</div>
+                                    <div>Poison</div>
+                                    <div>Bug</div>
+                                    <div></div>
+                                </td>
+                                <td>
+                                    <div>No Types</div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <section id="pokemon">
+                <h2>Pokémon</h2>
+                <hr>
+                <table id="pokemon-table">
+                    <thead>
+                        <th>#</th>
+                        <th colspan="2">Pokemon</th>
+                        <th colspan="2">Types</th>
+                    </thead>
+                    <tbody>
+                        <tr id="Bulbasaur">
+                            <td>0001</td>
+                            <td>
+                                <img src="images/web_mons/500px-0001Bulbasaur.png" alt="Bulbasaur" width="70px">
+                            </td>
+                            <td>
+                                <p class="pokemon-link">
+                                    <a href="bulbasaur.html">Bulbasaur</a>
+                                </p>
+                            </td>
+                            <td class="grass-type">
+                                <span class="type-link">
+                                    <a href="grass_type.html" style="color: #000;">Grass</a>
+                                </span>
+                            </td>
+                            <td class="poison-type">
+                                <span>Poison</span>
+                            </td>
+                        </tr>
+                        <tr id="Ivysaur">
+                            <td>0002</td>
+                            <td>
+                                <img src="images/web_mons/500px-0002Ivysaur.png" alt="Ivysaur" width="70px">
+                            </td>
+                            <td>
+                                <p class="pokemon-link">
+                                    <a href="ivysaur.html">Ivysaur</a>
+                                </p>
+                            </td>
+                            <td class="grass-type">
+                                <span class="type-link">
+                                    <a href="grass_type.html" style="color: #000;">Grass</a>
+                                </span>
+                            </td>
+                            <td class="poison-type">
+                                <span>Poison</span>
+                            </td>
+                        </tr>
+                        <tr id="Venusaur">
+                            <td>0003</td>
+                            <td>
+                                <img src="images/web_mons/500px-0003Venusaur.png" alt="Venusaur" width="70px">
+                            </td>
+                            <td>
+                                <p class="pokemon-link">
+                                    <a href="venusaur.html">Venusaur</a>
+                                </p>
+                            </td>
+                            <td class="grass-type">
+                                <span class="type-link">
+                                    <a href="grass_type.html" style="color: #000;">Grass</a>
+                                </span>
+                            </td>
+                            <td class="poison-type">
+                                <span>Poison</span>
+                            </td>
+                        </tr>
+                        <tr id="Weedle">
+                            <td>0013</td>
+                            <td>
+                                <img src="images/web_mons/500px-0013Weedle.png" alt="Weedle" width="70px">
+                            </td>
+                            <td>
+                                <p class="pokemon-link">
+                                    <a href="weedle.html">Weedle</a>
+                                </p>
+                            </td>
+                            <td class="bug-type">
+                                <span class="type-link">
+                                    <a href="bug_type.html" style="color: #000;">Bug</a>
+                                </span>
+                            </td>
+                            <td class="poison-type">
+                                <span>Poison</span>
+                            </td>
+                        </tr>
+                        <tr id="Kakuna">
+                            <td>0014</td>
+                            <td>
+                                <img src="images/web_mons/500px-0014Kakuna.png" alt="Kakuna" width="70px">
+                            </td>
+                            <td>
+                                <p class="pokemon-link">
+                                    <a href="kakuna.html">Kakuna</a>
+                                </p>
+                            </td>
+                            <td class="bug-type">
+                                <span class="type-link">
+                                    <a href="bug_type.html" style="color: #000;">Bug</a>
+                                </span>
+                            </td>
+                            <td class="poison-type">
+                                <span>Poison</span>
+                            </td>
+                        </tr>
+                        <tr id="Beedrill">
+                            <td>0015</td>
+                            <td>
+                                <img src="images/web_mons/500px-0015Beedrill.png" alt="Beedrill" width="70px">
+                            </td>
+                            <td>
+                                <p class="pokemon-link">
+                                    <a href="beedrill.html">Beedrill</a>
+                                </p>
+                            </td>
+                            <td class="bug-type">
+                                <span class="type-link">
+                                    <a href="bug_type.html" style="color: #000;">Bug</a>
+                                </span>
+                            </td>
+                            <td class="poison-type">
+                                <span>Poison</span>
+                            </td>
+                        </tr>
+                        <tr id="Ekans">
+                            <td>0023</td>
+                            <td>
+                                <img src="images/web_mons/500px-0023Ekans.png" alt="Beedrill" width="70px">
+                            </td>
+                            <td>
+                                <p class="pokemon-link">
+                                    <a href="ekans.html">Ekans</a>
+                                </p>
+                            </td>
+                            <td colspan="2" class="poison-type">
+                                <span>Poison</span>
+                            </td>
+                        </tr>
+                        <tr id="Nidoran&female;">
+                            <td>0029</td>
+                            <td>
+                                <img src="images/web_mons/500px-0029Nidoran.png" alt="Nidoran&female;" width="70px">
+                            </td>
+                            <td>
+                                <p class="pokemon-link">
+                                    <a href="nidoran-female.html">Nidoran&female;</a>
+                                </p>
+                            </td>
+                            <td colspan="2" class="poison-type">
+                                <span>Poison</span>
+                            </td>
+                        </tr>
+                        <tr id="Nidorina">
+                            <td>0030</td>
+                            <td>
+                                <img src="images/web_mons/500px-0030Nidorina.png" alt="Nidorina" width="70px">
+                            </td>
+                            <td>
+                                <p class="pokemon-link">
+                                    <a href="nidorina.html">Nidorina</a>
+                                </p>
+                            </td>
+                            <td colspan="2" class="poison-type">
+                                <span>Poison</span>
+                            </td>
+                        </tr>
+                        <tr id="Nidoran&male;">
+                            <td>0032</td>
+                            <td>
+                                <img src="images/web_mons/500px-0032Nidoran.png" alt="Nidoran&male;" width="70px">
+                            </td>
+                            <td>
+                                <p class="pokemon-link">
+                                    <a href="nidoran-male.html">Nidoran&male;</a>
+                                </p>
+                            </td>
+                            <td colspan="2" class="poison-type">
+                                <span>Poison</span>
+                            </td>
+                        </tr>
+                        <tr id="Nidorino">
+                            <td>0033</td>
+                            <td>
+                                <img src="images/web_mons/500px-0033Nidorino.png" alt="Nidorino" width="70px">
+                            </td>
+                            <td>
+                                <p class="pokemon-link">
+                                    <a href="nidorino.html">Nidorino</a>
+                                </p>
+                            </td>
+                            <td colspan="2" class="poison-type">
+                                <span>Poison</span>
+                            </td>
+                        </tr>
+                        <tr id="Zubat">
+                            <td>0041</td>
+                            <td>
+                                <img alt="Zubat">
+                            </td>
+                            <td>
+                                <p>Zubat</p>
+                            </td>
+                            <td class="poison-type">
+                                <span>Poison</span>
+                            </td>
+                            <td class="flying-type">
+                                <span>Flying</span>
+                            </td>
+                        </tr>
+                        <tr id="Golbat">
+                            <td>0042</td>
+                            <td>
+                                <img alt="Golbat">
+                            </td>
+                            <td>
+                                <p>Golbat</p>
+                            </td>
+                            <td class="poison-type">
+                                <span>Poison</span>
+                            </td>
+                            <td class="flying-type">
+                                <span>Flying</span>
+                            </td>
+                        </tr>
+                        <tr id="Oddish">
+                            <td>0043</td>
+                            <td>
+                                <img alt="Oddish">
+                            </td>
+                            <td>
+                                <p>Oddish</p>
+                            </td>
+                            <td class="grass-type">
+                                <span>Grass</span>
+                            </td>
+                            <td class="poison-type">
+                                <span>Poison</span>
+                            </td>
+                        </tr>
+                        <tr id="Gloom">
+                            <td>0044</td>
+                            <td>
+                                <img alt="Gloom">
+                            </td>
+                            <td>
+                                <p>Gloom</p>
+                            </td>
+                            <td class="grass-type">
+                                <span>Grass</span>
+                            </td>
+                            <td class="poison-type">
+                                <span>Poison</span>
+                            </td>
+                        </tr>
+                        <tr id="Venonat">
+                            <td>0048</td>
+                            <td>
+                                <img alt="Venonat">
+                            </td>
+                            <td>
+                                <p>Venonat</p>
+                            </td>
+                            <td class="bug-type">
+                                <span>Bug</span>
+                            </td>
+                            <td class="poison-type">
+                                <span>Poison</span>
+                            </td>
+                        </tr>
+                        <tr id="Bellsprout">
+                            <td>0069</td>
+                            <td>
+                                <img alt="Bellsprout">
+                            </td>
+                            <td>
+                                <p>Bellsprout</p>
+                            </td>
+                            <td class="grass-type">
+                                <span>Grass</span>
+                            </td>
+                            <td class="poison-type">
+                                <span>Poison</span>
+                            </td>
+                        </tr>
+                        <tr id="Weepinbell">
+                            <td>0070</td>
+                            <td>
+                                <img alt="Weepinbell">
+                            </td>
+                            <td>
+                                <p>Weepinbell</p>
+                            </td>
+                            <td class="grass-type">
+                                <span>Grass</span>
+                            </td>
+                            <td class="poison-type">
+                                <span>Poison</span>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+            <section id="moves">
+                <h2>Moves</h2>
+                <hr>
+                <table id="moves-table">
+                    <thead>
+                        <tr>
+                            <th>Gen</th>
+                            <th>Move</th>
+                            <th>Category</th>
+                            <th>Power</th>
+                            <th>PP</th>
+                            <th>Accuracy</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr id="Acid">
+                            <th class="gen1">
+                                <span>I</span>
+                            </th>
+                            <td>
+                                <p>Acid</p>
+                            </td>
+                            <td class="special">
+                                <p>Special</p>
+                            </td>
+                            <td>
+                                <p>40</p>
+                            </td>
+                            <td>
+                                <p>100%</p>
+                            </td>
+                            <td>
+                                <p>30</p>
+                                <p class="small">(Max: 48)</p>
+                            </td>
+                        </tr>
+                        <tr id="Poison-Powder">
+                            <th class="gen1">
+                                <span>I</span>
+                            </th>
+                            <td>
+                                <p>Poison Powder</p>
+                            </td>
+                            <td class="status">
+                                <p>Status</p>
+                            </td>
+                            <td>
+                                <p>--</p>
+                            </td>
+                            <td>
+                                <p>75%</p>
+                            </td>
+                            <td>
+                                <p>35</p>
+                                <p class="small">(Max: 56)</p>
+                            </td>
+                        </tr>
+                        <tr id="Poison-Sting">
+                            <th class="gen1">
+                                <span>I</span>
+                            </th>
+                            <td>
+                                <p>Poison Sting</p>
+                            </td>
+                            <td class="physical">
+                                <p>Physical</p>
+                            </td>
+                            <td>
+                                <p>15</p>
+                            </td>
+                            <td>
+                                <p>100%</p>
+                            </td>
+                            <td>
+                                <p>35</p>
+                                <p class="small">(Max: 56)</p>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+        <footer>
+            <h3>Related Articles</h3>
+            <ul>
+                <li>
+                    <a href="normal_type.html">Normal (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="fire_type.html">Fire (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="water_type.html">Water (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="grass_type.html">Grass (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="electric_type.html">Electric (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="ice_type.html">Ice (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="fighting_type.html">Fighting (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="ground_type.html">Ground (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="flying_type.html">Flying (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="psychic_type.html">Psychic (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="bug_type.html">Bug (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="rock_type.html">Rock (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="ghost_type.html">Ghost (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="dragon_type.html">Dragon (Type) | Master PD</a>
+                </li>
+            </ul>
+        </footer>
+    </body>
+</html>

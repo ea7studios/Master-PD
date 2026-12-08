@@ -1,0 +1,163 @@
+@font-face {
+    font-family: Inter;
+    src: url(fonts/Inter-VariableFont_opsz\,wght.ttf), format(ttf);
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Inter;
+}
+
+:root,
+:root:has(#normal:checked) {
+    --theme-color: #e8e8e8;
+    --font-color: #4c4c4c;
+    --extra-color1: #c6c6c6;
+    --extra-color2: #585858;
+    --extra-color3: #f7f7f7;
+    --full-color: #b8b8b8;
+}
+
+:root:has(#fire:checked) {
+    --theme-color: #ffcfcf;
+    --font-color: #704c4c;
+    --extra-color1: #e0c6c6;
+    --extra-color2: #805858;
+    --extra-color3: #fff7f7;
+    --full-color: #ff6f6f;
+}
+:root:has(#water:checked) {
+    --theme-color: #cfdfff;
+    --font-color: #4c5a70;
+    --extra-color1: #c6cce0;
+    --extra-color2: #586580;
+    --extra-color3: #f0f7ff;
+    --full-color: #6fb8ff;
+}
+:root:has(#grass:checked) {
+    --theme-color: #e8ffe8;
+    --font-color: #4c704c;
+    --extra-color1: #c6e0c6;
+    --extra-color2: #588058;
+    --extra-color3: #f7fff7;
+    --full-color: #88ff88;
+}
+:root:has(#electric:checked) {
+    --theme-color: #ffffe8;
+    --font-color: #70704c;
+    --extra-color1: #e0e0c6;
+    --extra-color2: #808058;
+    --extra-color3: #fffff7;
+    --full-color: #b8b888;
+}
+:root:has(#ice:checked) {
+    --theme-color: #e8ffff;
+    --font-color: #4c6970;
+    --extra-color1: #c6e0ef;
+    --extra-color2: #58808f;
+    --extra-color3: #f7ffff;
+    --full-color: #88e8f0;
+}
+
+body {
+    background: var(--theme-color);
+    color: var(--font-color);
+}
+
+nav {
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    padding: 20px;
+    border-radius: 0 0 15px 15px;
+    border: 2px solid black;
+    background-color: var(--font-color);
+    a {
+        color: var(--theme-color);
+    }
+}
+
+main {
+    margin-top: 30px;
+    border: 1px solid var(--font-color);
+    border-radius: 25px;
+    padding: 20px;
+}
+
+h1 {
+    margin: 10px;
+    font-size: 28px;
+    text-align: left;
+    padding: 10px;
+    padding-bottom: 30px;
+    border-bottom: 1.5px solid var(--font-color);
+    margin-bottom: 70px;
+}
+
+#intro {
+    padding: 20px;
+    text-align: justify;
+    margin: 10px 10px 50px 10px;
+}
+
+#hp, #attack, #defense, #speed, #special {
+    padding: 15px;
+    margin: 20px 0;
+    text-align: justify;
+    p {
+        margin: 10px 0;
+    }
+}
+
+footer {
+    background: var(--font-color);
+    color: var(--theme-color);
+    padding: 30px 30px 50px;
+    li {
+        margin: 10px;
+    }
+    a {
+        color: var(--extra-color3);
+    }
+}
+
+
+.show-modal {
+    display: none;
+    position:fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: linear-gradient(#fff, var(--full-color));
+    border: 5px solid var(--font-color);
+    width: 80%;
+    height: 75%;
+    padding: 10px;
+    border-radius: 15px;
+    label {
+        display: block;
+        margin: 20px;
+        font-size: 20px;
+    }
+    h3 {
+        font-size: 40px;
+    }
+}
+
+input[type=checkbox]:checked + .show-modal {
+    display: grid;
+}
+
+.btn {
+    color: var(--theme-color);
+}
+
+hr {
+    height: 5px;
+    border-radius: 5px;
+    background-color: var(--font-color);
+    margin: 20px;
+}

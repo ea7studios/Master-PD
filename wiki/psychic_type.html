@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Psychic (Type) | Master PD</title>
+        <link rel="stylesheet" href="pokemon_type.css">
+    </head>
+    <body>
+        <nav>
+            <a href="index.html">
+                <img src="/Users/eagezo/Desktop/Career Projects/Master PD/images/yellow/240px-Generation_I_Pokédex.png" alt="Master Pokedex Logo" width="60px">
+            </a>
+            <a href="index.html">Home</a>
+            <a href="#pokemon">Pokemon</a>
+            <label for="open-settings" class="btn">Open Settings?</label>
+            <input type="checkbox" id="open-settings" hidden>
+            <div class="show-modal">
+                <h3>Want to change the theme?</h3>
+                <label><input type="radio" id="normal" name="theme"> Self-Destruct</label>
+                <label><input type="radio" id="fire" name="theme"> Ember</label>
+                <label><input type="radio" id="water" name="theme"> Water Gun</label>
+                <label><input type="radio" id="grass" name="theme"> Razor Leaf</label>
+                <label><input type="radio" id="electric" name="theme"> Thunder</label>
+                <label><input type="radio" id="ice" name="theme" disabled> Waiting...</label>
+                <label><input type="radio" id="fighting" name="theme"> Low Kick</label>
+                <label><input type="radio" id="poison" name="theme"> Poison Sting</label>
+                <label><input type="radio" id="ground" name="theme"> Dig</label>
+                <label><input type="radio" id="flying" name="theme"> Wing Attack</label>
+                <label><input type="radio" id="psychic" name="theme" checked> Psybeam</label>
+                <label><input type="radio" id="bug" name="theme"> Pin Missile</label>
+                <label><input type="radio" id="rock" name="theme"> Rock Throw</label>
+                <label><input type="radio" id="ghost" name="theme"> Confuse Ray</label>
+                <label><input type="radio" id="dragon" name="theme"> Dragon Rage</label>
+
+                <label for="open-settings" class="close-btn">Close</label>
+            </div>
+        </nav>
+        <main>
+            <h1>Psychic Type</h1>
+            <section id="type-chart">
+                <h2>Battle Properties</h2>
+                <hr>
+                <div id="type-chart-div">
+                    <table id="off-table">
+                        <thead>
+                            <th colspan="3">Offensive Properties of Water type</th>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th>Super effective (&times;2)</th>
+                                <th>Not very effective (&times;1/2)</th>
+                                <th>No effect (&times;0)</th>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div>Fighting</div>
+                                    <div>Poison</div>
+                                </td>
+                                <td>
+                                    <div>Psychic</div>
+                                    <div></div>
+                                </td>
+                                <td>
+                                    <div></div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <table id="def-table">
+                        <thead>
+                            <th colspan="3">Defensive Properties of Water Pokémon</th>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th>Weak to (&times;2)</th>
+                                <th>Resists (&times;1/2)</th>
+                                <th>Immune to (&times;0) </th>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div>Bug</div>
+                                    <div>Ghost</div>
+                                    <div></div>
+                                </td>
+                                <td>
+                                    <div>Fighting</div>
+                                    <div>Psychic</div>
+                                </td>
+                                <td>
+                                    <div>No Types</div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <section id="pokemon">
+                <h2>Pokémon</h2>
+                <hr>
+                <table id="pokemon-table">
+                    <thead>
+                        <th>#</th>
+                        <th colspan="2">Pokemon</th>
+                        <th colspan="2">Types</th>
+                    </thead>
+                    <tbody>
+                        <tr id="Abra">
+                            <td>0063</td>
+                            <td>
+                                <img alt="Abra">
+                            </td>
+                            <td>
+                                <p>Abra</p>
+                            </td>
+                            <td colspan="2" class="psychic-type">
+                                <span>Psychic</span>
+                            </td>
+                        </tr>
+                        <tr id="Kadabra">
+                            <td>0064</td>
+                            <td>
+                                <img alt="Kadabra">
+                            </td>
+                            <td>
+                                <p>Kadabra</p>
+                            </td>
+                            <td colspan="2" class="psychic-type">
+                                <span>Psychic</span>
+                            </td>
+                        </tr>
+                        <tr id="Alakazam">
+                            <td>0065</td>
+                            <td>
+                                <img alt="Alakazam">
+                            </td>
+                            <td>
+                                <p>Alakazam</p>
+                            </td>
+                            <td colspan="2" class="psychic-type">
+                                <span>Psychic</span>
+                            </td>
+                        </tr>
+                        <tr id="Drowzee">
+                            <td>0096</td>
+                            <td>
+                                <img alt="Drowzee">
+                            </td>
+                            <td>
+                                <p>Drowzee</p>
+                            </td>
+                            <td colspan="2" class="psychic-type">
+                                <span>Psychic</span>
+                            </td>
+                        </tr>
+                        <tr id="Hypno">
+                            <td>0097</td>
+                            <td>
+                                <img alt="Hypno">
+                            </td>
+                            <td>
+                                <p>Hypno</p>
+                            </td>
+                            <td colspan="2" class="psychic-type">
+                                <span>Psychic</span>
+                            </td>
+                        </tr>
+                        <tr id="Mr.-Mime">
+                            <td>0063</td>
+                            <td>
+                                <img alt="Mr. Mime">
+                            </td>
+                            <td>
+                                <p>Mr. Mime</p>
+                            </td>
+                            <td colspan="2" class="psychic-type">
+                                <span>Psychic</span>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+            <section id="moves">
+                <h2>Moves</h2>
+                <hr>
+                <table id="moves-table">
+                    <thead>
+                        <tr>
+                            <th>Gen</th>
+                            <th>Move</th>
+                            <th>Category</th>
+                            <th>Power</th>
+                            <th>PP</th>
+                            <th>Accuracy</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr id="Agility">
+                            <th class="gen1">
+                                <span>I</span>
+                            </th>
+                            <td>
+                                <p>Agility</p>
+                            </td>
+                            <td class="status">
+                                <p>Status</p>
+                            </td>
+                            <td>
+                                <p>--</p>
+                            </td>
+                            <td>
+                                <p>--%</p>
+                            </td>
+                            <td>
+                                <p>30</p>
+                                <p class="small">(Max: 48)</p>
+                            </td>
+                        </tr>
+                        <tr id="Barrier">
+                            <th class="gen1">
+                                <span>I</span>
+                            </th>
+                            <td>
+                                <p>Barrier</p>
+                            </td>
+                            <td class="status">
+                                <p>Status</p>
+                            </td>
+                            <td>
+                                <p>--</p>
+                            </td>
+                            <td>
+                                <p>--%</p>
+                            </td>
+                            <td>
+                                <p>20</p>
+                                <p class="small">(Max: 32)</p>
+                            </td>
+                        </tr>
+                        <tr id="Confusion">
+                            <th class="gen1">
+                                <span>I</span>
+                            </th>
+                            <td>
+                                <p>Confusion</p>
+                            </td>
+                            <td class="special">
+                                <p>Special</p>
+                            </td>
+                            <td>
+                                <p>50</p>
+                            </td>
+                            <td>
+                                <p>100%</p>
+                            </td>
+                            <td>
+                                <p>25</p>
+                                <p class="small">(Max: 40)</p>
+                            </td>
+                        </tr>
+                        <tr id="Hypnosis">
+                            <th class="gen1">
+                                <span>I</span>
+                            </th>
+                            <td>
+                                <p>Hypnosis</p>
+                            </td>
+                            <td class="status">
+                                <p>Status</p>
+                            </td>
+                            <td>
+                                <p>--</p>
+                            </td>
+                            <td>
+                                <p>60%</p>
+                            </td>
+                            <td>
+                                <p>20</p>
+                                <p class="small">(Max: 32)</p>
+                            </td>
+                        </tr>
+                        <tr id="Light-Screen">
+                            <th class="gen1">
+                                <span>I</span>
+                            </th>
+                            <td>
+                                <p>Light Screen</p>
+                            </td>
+                            <td class="status">
+                                <p>Status</p>
+                            </td>
+                            <td>
+                                <p>--</p>
+                            </td>
+                            <td>
+                                <p>--%</p>
+                            </td>
+                            <td>
+                                <p>30</p>
+                                <p class="small">(Max: 48)</p>
+                            </td>
+                        </tr>
+                        <tr id="Psybeam">
+                            <th class="gen1">
+                                <span>I</span>
+                            </th>
+                            <td>
+                                <p>Psybeam</p>
+                            </td>
+                            <td class="special">
+                                <p>Special</p>
+                            </td>
+                            <td>
+                                <p>65</p>
+                            </td>
+                            <td>
+                                <p>100%</p>
+                            </td>
+                            <td>
+                                <p>20</p>
+                                <p class="small">(Max: 32)</p>
+                            </td>
+                        </tr>
+                        <tr id="Rest">
+                            <th class="gen1">
+                                <span>I</span>
+                            </th>
+                            <td>
+                                <p>Rest</p>
+                            </td>
+                            <td class="status">
+                                <p>Status</p>
+                            </td>
+                            <td>
+                                <p>--</p>
+                            </td>
+                            <td>
+                                <p>--%</p>
+                            </td>
+                            <td>
+                                <p>5</p>
+                                <p class="small">(Max: 8)</p>
+                            </td>
+                        </tr>
+                        <tr id="Teleport">
+                            <th class="gen1">
+                                <span>I</span>
+                            </th>
+                            <td>
+                                <p>Teleport</p>
+                            </td>
+                            <td class="status">
+                                <p>Status</p>
+                            </td>
+                            <td>
+                                <p>--</p>
+                            </td>
+                            <td>
+                                <p>--%</p>
+                            </td>
+                            <td>
+                                <p>20</p>
+                                <p class="small">(Max: 32)</p>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+        <footer>
+            <h3>Related Articles</h3>
+            <ul>
+                <li>
+                    <a href="normal_type.html">Normal (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="fire_type.html">Fire (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="water_type.html">Water (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="grass_type.html">Grass (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="electric_type.html">Electric (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="ice_type.html">Ice (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="fighting_type.html">Fighting (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="poison_type.html">Poison (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="ground_type.html">Ground (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="flying_type.html">Flying (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="bug_type.html">Bug (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="rock_type.html">Rock (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="ghost_type.html">Ghost (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="dragon_type.html">Dragon (Type) | Master PD</a>
+                </li>
+            </ul>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Fighting (Type) | Master PD</title>
+        <link rel="stylesheet" href="pokemon_type.css">
+    </head>
+    <body>
+        <nav>
+            <a href="index.html">
+                <img src="/Users/eagezo/Desktop/Career Projects/Master PD/images/yellow/240px-Generation_I_Pokédex.png" alt="Master Pokedex Logo" width="60px">
+            </a>
+            <a href="index.html">Home</a>
+            <a href="#pokemon">Pokemon</a>
+            <label for="open-settings" class="btn">Open Settings?</label>
+            <input type="checkbox" id="open-settings" hidden>
+            <div class="show-modal">
+                <h3>Want to change the theme?</h3>
+                <label><input type="radio" id="normal" name="theme"> Self-Destruct</label>
+                <label><input type="radio" id="fire" name="theme"> Ember</label>
+                <label><input type="radio" id="water" name="theme"> Water Gun</label>
+                <label><input type="radio" id="grass" name="theme"> Razor Leaf</label>
+                <label><input type="radio" id="electric" name="theme"> Thunder</label>
+                <label><input type="radio" id="ice" name="theme" disabled> Waiting...</label>
+                <label><input type="radio" id="fighting" name="theme" checked> Low Kick</label>
+                <label><input type="radio" id="poison" name="theme"> Poison Sting</label>
+                <label><input type="radio" id="ground" name="theme"> Dig</label>
+                <label><input type="radio" id="flying" name="theme"> Wing Attack</label>
+                <label><input type="radio" id="psychic" name="theme"> Confusion</label>
+                <label><input type="radio" id="bug" name="theme"> Pin Missile</label>
+                <label><input type="radio" id="rock" name="theme"> Rock Throw</label>
+                <label><input type="radio" id="ghost" name="theme"> Confuse Ray</label>
+                <label><input type="radio" id="dragon" name="theme"> Dragon Rage</label>
+
+                <label for="open-settings" class="close-btn">Close</label>
+            </div>
+        </nav>
+        <main>
+            <h1>Fighting Type</h1>
+            <section id="type-chart">
+                <h2>Battle Properties</h2>
+                <hr>
+                <div id="type-chart-div">
+                    <table id="off-table">
+                        <thead>
+                            <th colspan="3">Offensive Properties of Fighting type</th>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th>Super effective (&times;2)</th>
+                                <th>Not very effective (&times;1/2)</th>
+                                <th>No effect (&times;0)</th>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div>Normal</div>
+                                    <div></div>
+                                    <div>Rock</div>
+                                    <div></div>
+                                    <div></div>
+                                </td>
+                                <td>
+                                    <div>Poison</div>
+                                    <div>Flying</div>
+                                    <div>Psychic</div>
+                                    <div>Bug</div>
+                                    <div></div>
+                                </td>
+                                <td>
+                                    <div></div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <table id="def-table">
+                        <thead>
+                            <th colspan="3">Defensive Properties of Fighting Pokémon</th>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th>Weak to (&times;2)</th>
+                                <th>Resists (&times;1/2)</th>
+                                <th>Immune to (&times;0) </th>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div>Flying</div>
+                                    <div>Psychic</div>
+                                    <div></div>
+                                </td>
+                                <td>
+                                    <div>Bug</div>
+                                    <div>Rock</div>
+                                    <div></div>
+                                </td>
+                                <td>
+                                    <div>No Types</div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <section id="pokemon">
+                <h2>Pokémon</h2>
+                <hr>
+                <table id="pokemon-table">
+                    <thead>
+                        <th>#</th>
+                        <th colspan="2">Pokemon</th>
+                        <th colspan="2">Types</th>
+                    </thead>
+                    <tbody>
+                        <tr id="Mankey">
+                            <td>0056</td>
+                            <td>
+                                <img alt="Mankey">
+                            </td>
+                            <td>
+                                <p>Mankey</p>
+                            </td>
+                            <td colspan="2" class="fighting-type">
+                                <span>Fighting</span>
+                            </td>
+                        </tr>
+                        <tr id="Primeape">
+                            <td>0057</td>
+                            <td>
+                                <img alt="Primeape">
+                            </td>
+                            <td>
+                                <p>Primeape</p>
+                            </td>
+                            <td colspan="2" class="fighting-type">
+                                <span>Fighting</span>
+                            </td>
+                        </tr>
+                        <tr id="Machop">
+                            <td>0066</td>
+                            <td>
+                                <img alt="Machop">
+                            </td>
+                            <td>
+                                <p>Machop</p>
+                            </td>
+                            <td colspan="2" class="fighting-type">
+                                <span>Fighting</span>
+                            </td>
+                        </tr>
+                        <tr id="Machoke">
+                            <td>0067</td>
+                            <td>
+                                <img alt="Machoke">
+                            </td>
+                            <td>
+                                <p>Machoke</p>
+                            </td>
+                            <td class="fighting-type" colspan="2">
+                                <span>Fighting</span>
+                            </td>
+                        </tr>
+                        <tr id="Machamp">
+                            <td>0068</td>
+                            <td>
+                                <img alt="Machamp">
+                            </td>
+                            <td>
+                                <p>Machamp</p>
+                            </td>
+                            <td colspan="2" class="fighting-type">
+                                <span>Fighting</span>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+            <section id="moves">
+                <h2>Moves</h2>
+                <hr>
+                <table id="moves-table">
+                    <thead>
+                        <tr>
+                            <th>Gen</th>
+                            <th>Move</th>
+                            <th>Category</th>
+                            <th>Power</th>
+                            <th>PP</th>
+                            <th>Accuracy</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr id="Double-Kick">
+                            <th class="gen1">
+                                <span>I</span>
+                            </th>
+                            <td>
+                                <p>Double Kick</p>
+                            </td>
+                            <td class="physical">
+                                <p>Physical</p>
+                            </td>
+                            <td>
+                                <p>30</p>
+                            </td>
+                            <td>
+                                <p>100%</p>
+                            </td>
+                            <td>
+                                <p>30</p>
+                                <p class="small">(Max: 48)</p>
+                            </td>
+                        </tr>
+                        <tr id="Low-Kick">
+                            <th class="gen1">
+                                <span>I</span>
+                            </th>
+                            <td>
+                                <p>Low Kick</p>
+                            </td>
+                            <td class="physical">
+                                <p>Physical</p>
+                            </td>
+                            <td>
+                                <p>50</p>
+                            </td>
+                            <td>
+                                <p>90%</p>
+                            </td>
+                            <td>
+                                <p>30</p>
+                                <p class="small">(Max: 48)</p>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+        <footer>
+            <h3>Related Articles</h3>
+            <ul>
+                <li>
+                    <a href="normal_type.html">Normal (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="fire_type.html">Fire (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="water_type.html">Water (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="grass_type.html">Grass (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="electric_type.html">Electric (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="ice_type.html">Ice (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="poison_type.html">Poison (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="ground_type.html">Ground (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="flying_type.html">Flying (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="psychic_type.html">Psychic (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="bug_type.html">Bug (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="rock_type.html">Rock (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="ghost_type.html">Ghost (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="dragon_type.html">Dragon (Type) | Master PD</a>
+                </li>
+            </ul>
+        </footer>
+    </body>
+</html>

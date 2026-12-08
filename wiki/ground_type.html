@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Ground (Type) | Master PD</title>
+        <link rel="stylesheet" href="pokemon_type.css">
+    </head>
+    <body>
+        <nav>
+            <a href="index.html">
+                <img src="images/240px-Generation_I_Pokédex.png" alt="Master Pokedex Logo" width="60px">
+            </a>
+            <a href="index.html">Home</a>
+            <a href="#pokemon">Pokemon</a>
+            <label for="open-settings" class="btn">Open Settings?</label>
+            <input type="checkbox" id="open-settings" hidden>
+            <div class="show-modal">
+                <h3>Want to change the theme?</h3>
+                <label><input type="radio" id="default" name="theme" checked> Default</label>
+                <label><input type="radio" id="normal" name="theme"> Normal</label>
+                <label><input type="radio" id="fire" name="theme"> Fire</label>
+                <label><input type="radio" id="water" name="theme"> Water</label>
+                <label><input type="radio" id="grass" name="theme"> Grass</label>
+                <label><input type="radio" id="electric" name="theme"> Electric</label>
+                <label><input type="radio" id="ice" name="theme"> Ice</label>
+                <label><input type="radio" id="fighting" name="theme"> Fighting</label>
+                <label><input type="radio" id="poison" name="theme"> Poison</label>
+                <label><input type="radio" id="ground" name="theme"> Ground</label>
+                <label><input type="radio" id="flying" name="theme"> Flying</label>
+                <label><input type="radio" id="psychic" name="theme"> Psychic</label>
+                <label><input type="radio" id="bug" name="theme"> Bug</label>
+                <label><input type="radio" id="rock" name="theme"> Rock</label>
+                <label><input type="radio" id="ghost" name="theme"> Ghost</label>
+                <label><input type="radio" id="dragon" name="theme"> Dragon</label>
+
+                <label for="open-settings" class="close-btn">Close</label>
+            </div>
+        </nav>
+        <main>
+            <h1>Ground Type</h1>
+            <section id="type-chart">
+                <h2>Battle Properties</h2>
+                <hr>
+                <div id="type-chart-div">
+                    <table id="off-table">
+                        <thead>
+                            <th colspan="3">Offensive Properties of Ground type</th>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th>Super effective (&times;2)</th>
+                                <th>Not very effective (&times;1/2)</th>
+                                <th>No effect (&times;0)</th>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div>Fire</div>
+                                    <div>Electric</div>
+                                    <div>Poison</div>
+                                    <div>Rock</div>
+                                </td>
+                                <td>
+                                    <div>Grass</div>
+                                    <div>Bug</div>
+                                </td>
+                                <td>
+                                    <div>Flying</div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <table id="def-table">
+                        <thead>
+                            <th colspan="3">Defensive Properties of Ground Pokémon</th>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th>Weak to (&times;2)</th>
+                                <th>Resists (&times;1/2)</th>
+                                <th>Immune to (&times;0) </th>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div>Water</div>
+                                    <div>Grass</div>
+                                    <div>Ice</div>
+                                </td>
+                                <td>
+                                    <div>Poison</div>
+                                    <div>Rock</div>
+                                </td>
+                                <td>
+                                    <div>Electric</div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <section id="pokemon">
+                <h2>Pokémon</h2>
+                <hr>
+                <table id="pokemon-table">
+                    <thead>
+                        <th>#</th>
+                        <th colspan="2">Pokemon</th>
+                        <th colspan="2">Types</th>
+                    </thead>
+                    <tbody>
+                        <tr id="Sandshrew">
+                            <td>0027</td>
+                            <td>
+                                <img src="images/web_mons/500px-0027Sandshrew.png" alt="Sandshrew" width="70px">
+                            </td>
+                            <td>
+                                <p class="pokemon-link">
+                                    <a href="sandshrew.html">Sandshrew</a>
+                                </p>
+                            </td>
+                            <td colspan="2" class="ground-type">
+                                <span>Ground</span>
+                            </td>
+                        </tr>
+                        <tr id="Sandslash">
+                            <td>0028</td>
+                            <td>
+                                <img src="images/web_mons/500px-0028Sandslash.png" alt="Sandslash" width="70px">
+                            </td>
+                            <td>
+                                <p class="pokemon-link">
+                                    <a href="sandslash.html">Sandslash</a>
+                                </p>
+                            </td>
+                            <td colspan="2" class="ground-type">
+                                <span>Ground</span>
+                            </td>
+                        </tr>
+                        <tr id="Diglett">
+                            <td>0050</td>
+                            <td>
+                                <img alt="Diglett">
+                            </td>
+                            <td>
+                                <p>Diglett</p>
+                            </td>
+                            <td colspan="2" class="ground-type">
+                                <span>Ground</span>
+                            </td>
+                        </tr>
+                        <tr id="Dugtrio">
+                            <td>0051</td>
+                            <td>
+                                <img alt="Dugtrio">
+                            </td>
+                            <td>
+                                <p>Dugtrio</p>
+                            </td>
+                            <td class="ground-type" colspan="2">
+                                <span>Ground</span>
+                            </td>
+                        </tr>
+                        <tr id="Geodude">
+                            <td>0074</td>
+                            <td>
+                                <img alt="Geodude">
+                            </td>
+                            <td>
+                                <p>Geodude</p>
+                            </td>
+                            <td class="rock-type">
+                                <span>Rock</span>
+                            </td>
+                            <td class="ground-type">
+                                <span>Ground</span>
+                            </td>
+                        </tr>
+                        <tr id="Graveler">
+                            <td>0075</td>
+                            <td>
+                                <img alt="Graveler">
+                            </td>
+                            <td>
+                                <p>Graveler</p>
+                            </td>
+                            <td class="rock-type">
+                                <span>Rock</span>
+                            </td>
+                            <td class="ground-type">
+                                <span>Ground</span>
+                            </td>
+                        </tr>
+                        <tr id="Golem">
+                            <td>0076</td>
+                            <td>
+                                <img alt="Golem">
+                            </td>
+                            <td>
+                                <p>Golem</p>
+                            </td>
+                            <td class="rock-type">
+                                <span>Rock</span>
+                            </td>
+                            <td class="ground-type">
+                                <span>Ground</span>
+                            </td>
+                        </tr>
+                        <tr id="Onix">
+                            <td>0095</td>
+                            <td>
+                                <img alt="Onix">
+                            </td>
+                            <td>
+                                <p>Onix</p>
+                            </td>
+                            <td class="rock-type">
+                                <span>Rock</span>
+                            </td>
+                            <td class="ground-type">
+                                <span>Ground</span>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+            <section id="moves">
+                <h2>Moves</h2>
+                <hr>
+                <table id="moves-table">
+                    <thead>
+                        <tr>
+                            <th>Gen</th>
+                            <th>Move</th>
+                            <th>Category</th>
+                            <th>Power</th>
+                            <th>PP</th>
+                            <th>Accuracy</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr id="Dig">
+                            <th class="gen1">
+                                <span>I</span>
+                            </th>
+                            <td>
+                                <p>Dig</p>
+                            </td>
+                            <td class="physical">
+                                <p>Physical</p>
+                            </td>
+                            <td>
+                                <p>80</p>
+                            </td>
+                            <td>
+                                <p>100%</p>
+                            </td>
+                            <td>
+                                <p>10</p>
+                                <p class="small">(Max: 16)</p>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+        <footer>
+            <h3>Related Articles</h3>
+            <ul>
+                <li>
+                    <a href="normal_type.html">Normal (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="fire_type.html">Fire (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="water_type.html">Water (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="grass_type.html">Grass (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="electric_type.html">Electric (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="ice_type.html">Ice (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="fighting_type.html">Fighting (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="poison_type.html">Poison (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="flying_type.html">Flying (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="psychic_type.html">Psychic (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="bug_type.html">Bug (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="rock_type.html">Rock (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="ghost_type.html">Ghost (Type) | Master PD</a>
+                </li>
+                <li>
+                    <a href="dragon_type.html">Dragon (Type) | Master PD</a>
+                </li>
+            </ul>
+        </footer>
+    </body>
+</html>

@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+:root {
+    --border-color: #555;
+    --opp-color: #000;
+    --full-color: #eee;
+}
+
+body {
+    background: linear-gradient(#fff,#f1f0c6);
+}
+
+#navbar {
+    background: #fddb31;
+    display: flex;
+    justify-content: flex-start;
+    gap: 20px;
+    padding: 5px 15px;
+}
+
+header {
+    background: yellow;
+    padding: 20px;
+    color: blue;
+    h1 {
+        text-align: center;
+        font-size: 4rem;
+    };
+    details {
+        text-align: justify;
+        margin: 50px 10px 10px;
+        p {
+            background: linear-gradient(transparent, #fddb31);
+        }
+    }
+    details:hover {
+        background: #fddb31;
+    }
+}
+
+main {
+    padding: 10px;
+    width: 85%;
+    margin-left: 10%;
+}
+
+#intro {
+    background-color: #fddb31;
+    text-align: center;
+    color: #cb8100;
+}
+.poke-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+.poke-tile {
+    border: 8px solid var(--border-color);
+    border-radius: 15px;
+    text-align: center;
+    background: var(--full-color);
+    box-shadow: 0 0 5px yellow;
+    img {
+        width: 100%;
+        image-rendering: pixelated;
+    }
+    h3 {
+        padding: 10px;
+        font-size: 1.5rem;
+        border-bottom: 1px solid;
+        color: var(--opp-color);
+    }
+    p {
+        padding: 5px;
+    }
+}
+
+.poke-tile:hover {
+    background: #000;
+}
+.poke-tile:active {
+    background: (--full-color);
+}
+.normal1 {
+    --full-color: #ccccd1;
+    --opp-color: #33332e;
+}
+.electric1 {
+    --full-color: #f8ee36;
+    --opp-color: #0711c9;
+}
+
+.electric2 {
+    --border-color: #c8be06;
+}
+
+.flying2 {
+    --border-color: #468cce;
+}
+
+footer {
+    padding: 20px;
+    background: linear-gradient(#2a2a00 70%, #cfcf00);
+    color: white;
+}
